@@ -1,0 +1,218 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    direction: rtl;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+body, .container , header, main , main > div , main form, ul li, footer form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container , main, header , footer form{
+    flex-direction: column;
+}
+main > div{
+    justify-content: space-between;
+    width: 90%;
+}
+body {
+    min-height: 100vh;
+}
+.container {
+    background-color: wheat;
+    min-width: 380px;
+    width: 95%;
+    max-width: 800px;
+}
+.container header{
+    padding: 20px;
+    background-color: cadetblue;
+    color: white;
+    width: 100%;
+}
+.container header h1{
+    margin-bottom: 30px;
+}
+.container header input{
+    padding: 5px 10px;
+    font-size: 16px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+}
+.container header select{
+    padding: 2px 5px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+}
+.container main{
+    width: 100%;
+    padding-inline: 20px;
+    padding-bottom: 100px;
+}
+.container main #pt{
+    font-size: 30px;
+    display: none;
+}
+.container main h2{
+    color: darkblue;
+    margin-block: 20px;
+    align-self: flex-start;
+}
+.container main > div > p{
+    font-weight: bold;
+}
+#tr{
+    color: blue;
+}
+.container main ul{
+    width: inherit;
+}
+main > ul li{
+    width: 90%;
+    margin: 0 auto;
+    justify-content: space-between;
+    border-right: 5px solid white;
+    padding-right: 20px;
+    margin-block: 20px;
+    transition: all 0.2s;
+    text-align: center;
+    background-color: rgba(255,255, 255, 0.5);
+    border-radius: 10px;
+}
+main > ul li:hover{
+    border-color: tomato;
+}
+main > ul li .deletespan:active{
+    background-color: red;
+}
+li .deletespan{
+    background-color: tomato;
+    color: white;
+    padding: 5px 9px;
+    border-radius: 25%;
+    font-weight: bold;
+    cursor: pointer;
+    float: left;
+}
+li .datespan , .moneyspan{
+    font-size: 20px;
+}
+li .moneyspan{
+    float: right;
+}
+.container main form{
+    align-self: flex-start;
+    margin: 20px;
+    font-weight: bold;
+}
+
+
+main form {
+    width: 90%;
+    justify-content: space-between;
+}
+
+main form label{
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+#detail{
+    margin-top: 20px;
+    margin-bottom: 5px;
+    font-size: 16px;
+    /* font-style: italic; */
+}
+#d1, #d2{
+    font-weight: bold;
+}
+#d1{
+    color: green;
+}
+#d2{
+    color: red;
+}
+#m{
+    color: blue;
+}
+
+#showf{
+    padding: 10px;
+    background-color: green;
+    color: white;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+#hidingf{
+    font-weight: 400;
+    font-size: 24px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    width: 20px;
+    padding: 5px;
+    position: absolute;
+    right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container footer{
+    background-color: steelblue;
+    width: 100%;
+    padding-block: 20px;
+    display: none;
+    position: relative;
+}
+footer form{
+    gap: 10px;
+}
+footer form div{
+    text-align: center;
+    position: relative;
+}
+footer div #s1 , #s2{
+    position: absolute;
+    left: 10px;
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+    top: 5px;
+    display: none;
+}
+footer input{
+    min-width: 300px;
+    width: 60%;
+    max-width: 400px;    
+    font-size: 18px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    padding: 3px 13px;
+    border: 1px solid white;
+}
+footer button{
+    font-size: 20px;
+    padding: 5px 15px;
+    background-color: transparent;
+    border: none;
+    color: white;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 30%;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+footer button:active{
+    background-color: rgba(0,0, 0, 0.5);
+}

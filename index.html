@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عواید دکان</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>آمار عــواید دکــــــان</h1>
+            <form>
+                <input id="search" placeholder="ایجا جستجو کنید..." type="text">
+                <select id="sel">
+                    <option value="date">تاریخ</option>
+                    <option value="money">پول</option>
+                </select>
+            </form>
+        </header>
+        <main>
+            <div>
+                <h2 id="title">عایدات دکان فی روز</h2>
+                <p>تعداد روز ها: <span id="tr"></span></p>
+            </div>
+            <p id="pt">خالی است !!! جیزی وارد کنید.</p>
+            <ul>
+            </ul>
+            <p id="detail">
+                از تاریخ <span id="d1">1403/12/13</span>  تا <span id="d2">1404/2/18</span> مجموع عواید <span id="m">21000</span> شده است.
+            </p>
+            <form>
+                <div>
+                    <input id="hiding" type="checkbox">
+                    <label for="hiding">مخفی کردن همه</label>
+                </div>
+                <p>اوسط عایدات در روز: <span id="da"></span></p>
+            </form>
+
+            <h1 id="showf">+</h1>
+
+        </main>
+        <footer>
+            <h1 id="hidingf">×</h1>
+            <form>
+                <div>
+                    <input id="dateadd" type="text" placeholder="تاریخ را .ترد کنید." autocomplete="off">
+                    <span id="s1">*</span>
+                </div>
+                <div>
+                    <input id="moneyadd" type="number" placeholder="مقدار پول را وارد کنید." autocomplete="off">
+                    <span id="s2">*</span>
+                </div>
+                <button id="addbtn">اضافه کردن این روز</button>
+            </form>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
